@@ -1,6 +1,8 @@
 > **Fixed** in `@apollo/client` 4.3.12 by [#13515](https://github.com/apollographql/apollo-client/pull/13515).
->
-> # Apollo Client: useQuery stays loading when skip turns on during a request
+
+
+
+ # Apollo Client: useQuery stays loading when skip turns on during a request
 
 `useQuery` never leaves `loading: true` if `skip` becomes `true` (or the options become `skipToken`) while the request is still in flight.
 
